@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#006f66",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#dae2fd",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "surface-bright": "#f7f9fb",
+                    "surface-tint": "#565e74",
+                    "on-secondary-fixed": "#00201d",
+                    "on-surface-variant": "#45464d",
+                    "on-background": "#191c1e",
+                    "on-surface": "#191c1e",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-fixed-dim": "#6bd8cb",
+                    "secondary-container": "#86f2e4",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#75859d",
+                    "inverse-surface": "#2d3133",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#f7f9fb",
+                    "background": "#f7f9fb",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "tertiary": "#000000",
+                    "primary": "#000000",
+                    "secondary": "#006a61",
+                    "on-secondary-fixed-variant": "#005049",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#89f5e7",
+                    "primary-fixed-dim": "#bec6e0",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#eff1f3",
+                    "tertiary-container": "#0b1c30",
+                    "tertiary-fixed": "#d3e4fe",
+                    "surface-container-high": "#e6e8ea",
+                    "on-primary-fixed": "#131b2e",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "on-primary-container": "#7c839b",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-dim": "#d8dadc",
+                    "primary-container": "#131b2e",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "surface-variant": "#e0e3e5",
+                    "inverse-primary": "#bec6e0",
+                    "surface-container": "#eceef0",
+                    "error": "#ba1a1a",
+                    "outline": "#76777d",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "2xl": "64px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "container-max": "1280px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "xl": "40px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "numeric-data": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "numeric-data": ["20px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            user-select: none;
+        }
+        .progress-ring__circle {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen pb-2xl">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-lg py-md z-50 bg-surface border-b border-outline-variant">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a person with a friendly expression, captured with high-end portrait lighting in a bright, modern studio. The lighting is soft and even, emphasizing a high-trust fintech brand aesthetic. The background is a clean, minimalist off-white, maintaining a premium and sophisticated atmosphere suitable for a private banking profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSTTZtsmUbHAErDk1WPWMGHEglBzc9D4saxeidTrTeI060Fgwi20H13XFtFUgYP-DHtMiwIq1YsjNGkDNef4y6-vhngSiJXmRMS3znsR1U0_TYEpixliv4LSZFNcrNa3Az_c1TR-KTTqXGbj4xhspCaZXmgHNj9HTVd9zgYHWerszfVaGUXJ0rCpjI6xlMCk4MuLtnVFU4qekJMdhPsGYunLA-r104RM7VSBimHE1RpJZHReck9TfGHnqhah_j3MvCrtKzRkvFMAc"/>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">FinTrack</h1>
+</div>
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 duration-100">
+            notifications
+        </button>
+</header>
+<main class="pt-2xl px-gutter max-w-container-max mx-auto space-y-lg">
+<!-- Monthly Budget Card -->
+<section class="mt-lg">
+<div class="bg-surface-container-lowest rounded-xl p-lg border border-outline-variant shadow-[0px_4px_20px_rgba(15,23,42,0.05)]">
+<div class="flex flex-col md:flex-row items-center justify-between gap-lg">
+<div class="space-y-sm text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-on-surface">Monthly Budget</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">Your spending limit for October</p>
+<div class="pt-md">
+<p class="font-display-lg text-display-lg text-primary">$2,450.00</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Spent of <span class="text-on-surface font-bold">$4,000.00</span></p>
+</div>
+</div>
+<div class="relative flex items-center justify-center w-48 h-48">
+<svg class="w-full h-full">
+<circle class="text-surface-container-highest stroke-current" cx="96" cy="96" fill="transparent" r="80" stroke-width="12"></circle>
+<circle class="text-secondary stroke-current progress-ring__circle" cx="96" cy="96" fill="transparent" r="80" stroke-dasharray="502.65" stroke-dashoffset="196" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-numeric-data text-numeric-data text-secondary">61%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Used</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Budgets -->
+<section class="space-y-md">
+<div class="flex justify-between items-end">
+<h3 class="font-headline-md text-headline-md text-on-surface">Category Budgets</h3>
+<a href="transactions.html" class="font-label-md text-label-md text-secondary hover:opacity-80 inline-flex items-center">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Food -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant">
+<div class="flex items-center gap-sm mb-md">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">restaurant</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Food</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">$450 of $800</p>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2">
+<div class="bg-secondary h-2 rounded-full" style="width: 56%"></div>
+</div>
+</div>
+<!-- Entertainment -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant">
+<div class="flex items-center gap-sm mb-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">movie</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Entertainment</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">$280 of $400</p>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+</div>
+</div>
+<!-- Shopping -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant">
+<div class="flex items-center gap-sm mb-md">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">shopping_bag</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Shopping</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">$820 of $1,000</p>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2">
+<div class="bg-on-tertiary-container h-2 rounded-full" style="width: 82%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Savings Goals -->
+<section class="space-y-md">
+<div class="flex justify-between items-end">
+<h3 class="font-headline-md text-headline-md text-on-surface">Savings Goals</h3>
+<button class="bg-secondary text-on-secondary px-md py-sm rounded-lg font-label-md text-label-md flex items-center gap-xs hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">add</span> Add Goal
+                </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- New Car -->
+<div class="group relative overflow-hidden bg-surface-container-lowest rounded-xl border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A sleek, modern luxury electric vehicle in a deep midnight blue, parked in a minimalist architectural setting during the golden hour. The lighting is dramatic and warm, highlighting the car's aerodynamic curves and polished surfaces. The scene reflects a premium lifestyle and long-term financial achievement, with a clean and sophisticated aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAseXPdB002A3dFKL0JYlKEF6Q3sUt8ctlpeYCmQF1TLONPoijFMWXV8gbepGWIa3mwSID6kgohqbr3KPJaBCG8nUIv67J2bk923Jbbr2l3yMPl4yzBby_1u0Sh07bs-Yt1O17uFL3MhvNh4DTUe7bPrjoXpPl_jDCINfkbceVjVHv_jNIoolWYe246OHcs3sWz2-9Vz_fm0mXNedL8CfMxK-zHH-PlTGa6FwtbG_JXOLKAFAMNUYTEYo4SrIupEu_7w_lp_CDKukE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+</div>
+<div class="p-lg space-y-md">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">New Car</h4>
+<p class="font-label-md text-label-md text-on-surface-variant">Target: Dec 2024</p>
+</div>
+<p class="font-numeric-data text-numeric-data text-primary">$18,400 / $35,000</p>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>52% completed</span>
+<span>$16,600 left</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-3">
+<div class="bg-secondary h-3 rounded-full" style="width: 52%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Vacation -->
+<div class="group relative overflow-hidden bg-surface-container-lowest rounded-xl border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A serene and luxurious tropical beach resort at dawn, featuring crystal clear turquoise water and white sand. The lighting is soft, ethereal, and airy, creating a sense of peace and relaxation. The composition is minimalist and high-end, representing a dream vacation goal with a sophisticated color palette of soft blues and warm whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1EiiPGtlUPR4_hj7UnhVak5aamVM5OXoQFud0J_Yzjbl7kma7R3mPQm-C6C_7YIuMlQHDikBsMKKoNFC-M6JJqFdGWKxFsPCEmgCKAKKMUaHY1-fgAii-upGwnHL_0md6zkE6dbYA_OX27kH0iMOM7PWN0f9Vd4JngRYO3EO9c_oClJuSRofJbNwboIjiFR10KUlrfekWWMSwzPIIQqpr8uzhO3Y7wyPGDK-oRWDj0mrr2hcnXu3S2sZAgmf6LLSRcdqhkxxK1Wk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+</div>
+<div class="p-lg space-y-md">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Vacation</h4>
+<p class="font-label-md text-label-md text-on-surface-variant">Target: June 2024</p>
+</div>
+<p class="font-numeric-data text-numeric-data text-primary">$4,200 / $5,000</p>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>84% completed</span>
+<span>$800 left</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-3">
+<div class="bg-secondary h-3 rounded-full" style="width: 84%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-md pb-safe bg-surface h-2xl border-t border-outline-variant shadow-sm">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary transition-colors" href="home.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary transition-colors" href="transactions.html">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm">Transactions</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary font-bold scale-110 duration-200 transition-transform" href="budgets.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm">Budgets</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                // Simplified active state toggle for demo
+                document.querySelectorAll('nav a').forEach(l => {
+                    l.classList.remove('text-secondary', 'font-bold', 'scale-110');
+                    l.classList.add('text-on-surface-variant');
+                    l.querySelector('span').style.fontVariationSettings = "'FILL' 0";
+                });
+                link.classList.add('text-secondary', 'font-bold', 'scale-110');
+                link.classList.remove('text-on-surface-variant');
+                link.querySelector('span').style.fontVariationSettings = "'FILL' 1";
+            });
+        });
+    </script>
+</body></html>
